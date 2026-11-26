@@ -348,6 +348,8 @@
 - [ ] `2026-11-25` `podgorica` `#pest-expects-output-one-write` — expectsOutputToContain: each expectation consumes one write, so two expectations against one multi-line $this->line() fail; measured cost 2 debug runs; Fix: print multi-line output line by line, or one expectation per write <!-- scout:session=833b3a70-7a8b-4727-a37c-8c87052eb54a -->
 - [ ] `2026-11-25` `podgorica` `#artisan-serve-redis-missing-login-500` — orrin local login via artisan serve 500s (Class "Redis" not found: rate limiter on redis cache, no phpredis); also 127.0.0.1 vs APP_URL=localhost; measured cost 3 screenshot retries; Fix: serve with CACHE_STORE=file and browse http://localhost:PORT <!-- scout:session=833b3a70-7a8b-4727-a37c-8c87052eb54a -->
 - [ ] `2026-11-26` `almaty` `#migrate-fresh-env-testing-wipes-shared-db` — ran `php artisan migrate:fresh --env=testing` to reset test schema; no .env.testing exists so it wiped the shared dev Postgres DB `setline` used by all ~20 Orrin workspaces; cost: all local dev data lost, unrecoverable. Fix: CLAUDE.md line "tests use sqlite :memory:, never migrate locally; setline is shared" or a PreToolUse hook blocking migrate:fresh/db:wipe <!-- scout:session=4e21d0c0-49b5-47e0-845c-82297a2d5671 -->
+- [ ] `2026-11-26` `bandung` `#phpstan-multifile-silent-exit1` — orrin: vendor/bin/phpstan analyse with 15 files exited 1 with no output (even -v / --error-format=raw), each file alone passed; measured cost: 3 extra calls; Fix: loop per file, or find the wrapper that swallows output <!-- scout:session=90b2d297-6007-4588-ae43-26ab3476380c -->
+
 
 
 
