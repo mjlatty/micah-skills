@@ -932,3 +932,9 @@ offered: A attached follow-ups (rec) · B answers at your thumb (corner chips + 
 picked: A · note: "I like A, but should be left aligned instead of right aligned cards"
 recommendation picked: yes (with a change)
 taste: log lines stay quiet under your bubble but name what and how much; questions as tidy cards with sizes in one segmented row and words/no as quiet links; questions belong on Orrin's side (left), not hung under your message; passed on the composer dock, tapback chips, always-open rows, a card per log and answers styled as your bubbles
+
+## 2026-11-30 · mjlatty/orrin · visual · iOS log lines + question cards · round 2
+offered: F question first, facts small (rec) · G A on Orrin's side (the literal note) · H in Orrin's serif bubble · I says what it's about (header) · J no card (challenger: does a question need a container)
+picked: J · note: "I like J, but (1) "text" from orrin should be in white "speech" bubble, (2) we should switch all orrin text to the same system font as the user-input text, and (3) instead of making reference to the earlier message we're responding to, just display the speech bubble as a reply UI to the earlier referent"
+recommendation picked: no
+taste: no card around a question, the prompt in Orrin's white speech bubble and the answers on the page; Orrin's text in the system font like the user's (serif out); context shown the chat way, as a reply to the earlier message, not a header that names it; passed on splitting the server's sentence, the serif bubble, the boxed card and the about-header
