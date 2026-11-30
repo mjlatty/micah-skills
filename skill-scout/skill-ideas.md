@@ -351,6 +351,8 @@
 - [ ] `2026-11-26` `bandung` `#phpstan-multifile-silent-exit1` — orrin: vendor/bin/phpstan analyse with 15 files exited 1 with no output (even -v / --error-format=raw), each file alone passed; measured cost: 3 extra calls; Fix: loop per file, or find the wrapper that swallows output <!-- scout:session=90b2d297-6007-4588-ae43-26ab3476380c -->
 - [ ] `2026-11-30` `jerusalem` `#testflight-make-exceeds-bash-timeout` — make testflight piped through tail ran past the 600s foreground limit and got backgrounded with no interim output; cost ~10 min blind wait; Fix: run make testflight with run_in_background from the start, no tail pipe <!-- scout:session=b6c0ccdb-dfb5-4836-8aa6-b14a520eae7e -->
 - [ ] `2026-11-30` `jerusalem` `#testflight-upload-offline-rearchive` — make testflight upload failed on a network drop after ~17min of "Waiting for SPI analysis"; make target re-archives on retry; Fix: add a make upload target that exports the existing build/Orrin.xcarchive <!-- scout:session=b6c0ccdb-dfb5-4836-8aa6-b14a520eae7e -->
+- [ ] `2026-11-30` `jerusalem` `#prod-env-change-needs-fpm-reload` — after editing prod .env + config:cache, orrin.app kept serving old config until php8.4-fpm reload (opcache); cost 2 extra round trips; Fix: note in docs/deploy.md or prod-debugging memory: env change = config:cache + fpm reload <!-- scout:session=b6c0ccdb-dfb5-4836-8aa6-b14a520eae7e -->
+
 
 
 
