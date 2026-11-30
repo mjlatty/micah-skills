@@ -1,7 +1,7 @@
 # Variant lab taste
 
 ## Calibration
-visual: recommendation picked 1 of 6 rounds, partly 1 (last 3: no, partly, yes — orrin replies ended on my rec once asked for it); OG lab also went to the bolder layout (H) over the literal reading of the note (F); moderation lab ended on J, not my F — rank the bolder structural layout above the restrained tidy-up
+visual: recommendation picked 2 of 7 rounds, partly 1 (last 3: no, partly, yes — orrin replies ended on my rec once asked for it); OG lab also went to the bolder layout (H) over the literal reading of the note (F); moderation lab ended on J, not my F — rank the bolder structural layout above the restrained tidy-up
 
 ## General
 
@@ -25,6 +25,10 @@ visual: recommendation picked 1 of 6 rounds, partly 1 (last 3: no, partly, yes �
 - [visual] colour: deep, muted, earthy 'premium' tones (forest default, terracotta) over Tailwind's bright defaults and amber · 2 for, 0 against · last 2026-11-25
 - [visual] accessibility: every colour variant must pass WCAG AA contrast, checked and shown · stated 2026-11-25
 
+- [visual] log lines: quiet line under your bubble that names what was logged and its number, over a count ("Logged 1 item") or a card per log · 1 for, 0 against · last 2026-11-30
+- [visual] Orrin's questions sit on Orrin's side (left), not attached under the user's message · stated 2026-11-30
+- [visual] answer options: equal segmented row with calories in each cell, "Other"/"no" as quiet links, over wrapping pills, list rows, tiles or reply bubbles · 1 for, 0 against · last 2026-11-30
+
 ## Open questions
 - [visual] concrete artifacts vs plain brand: landing + app went concrete, the OG image went plain — depends on surface size?
-- [visual] density: calm full cards vs compact rows — compact spam rows (G) passed over once; orrin replies passed on dense receipt slips (C); one more round before calling it
+- [visual] density: calm full cards vs compact rows — compact spam rows (G) passed over once; orrin replies passed on dense receipt slips (C); one more round before calling it; 2026-11-30 log lab passed on always-open rows (C) too — leaning calm

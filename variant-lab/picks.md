@@ -926,3 +926,9 @@ picked: Brass default · note: "lets do brass by default actually"
 recommendation picked: yes (Brass was the original recommended default)
 taste: keeps the warm gold lineage as the brand default; the deep/earthy tones are choices, not the face of the brand
 final: promoted 2026-11-25 — eight themes in Settings > Appearance (brass default, forest, terracotta, blush, plum, ocean, sand, graphite), alternate icons, site moved to brass. Profile re-checked: still deep/muted earthy tones over bright defaults; a set to pick from over one colour.
+
+## 2026-11-30 · mjlatty/orrin · visual · iOS log lines + question cards · round 1
+offered: A attached follow-ups (rec) · B answers at your thumb (corner chips + composer dock) · C always open (challenger: density) · D ledger rows, list cards · E say it back (answers as your reply bubbles)
+picked: A · note: "I like A, but should be left aligned instead of right aligned cards"
+recommendation picked: yes (with a change)
+taste: log lines stay quiet under your bubble but name what and how much; questions as tidy cards with sizes in one segmented row and words/no as quiet links; questions belong on Orrin's side (left), not hung under your message; passed on the composer dock, tapback chips, always-open rows, a card per log and answers styled as your bubbles
