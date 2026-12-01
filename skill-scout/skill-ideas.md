@@ -353,6 +353,8 @@
 - [ ] `2026-11-30` `jerusalem` `#testflight-upload-offline-rearchive` — make testflight upload failed on a network drop after ~17min of "Waiting for SPI analysis"; make target re-archives on retry; Fix: add a make upload target that exports the existing build/Orrin.xcarchive <!-- scout:session=b6c0ccdb-dfb5-4836-8aa6-b14a520eae7e -->
 - [ ] `2026-11-30` `jerusalem` `#prod-env-change-needs-fpm-reload` — after editing prod .env + config:cache, orrin.app kept serving old config until php8.4-fpm reload (opcache); cost 2 extra round trips; Fix: note in docs/deploy.md or prod-debugging memory: env change = config:cache + fpm reload <!-- scout:session=b6c0ccdb-dfb5-4836-8aa6-b14a520eae7e -->
 - [ ] `2026-11-30` `tripoli` `#ips-crash-grep-dumps-json` — grep -A40 on a simulator .ips crash report (one-line JSON threads) dumped ~10k tokens of every thread; Fix: parse with python json, print only the triggered thread symbol/sourceFile/sourceLine for top 8 frames <!-- scout:session=c4432f6b-bdc7-4d8a-be8b-011930220fa7 -->
+- [ ] `2026-11-30` `kinshasa-v1` `#ios-lab-simctl-launch-hang` — variant-lab iOS shoot.sh: simctl launch hung 18+ min while another workspace ran its own lab on a second simulator; background job hit its time limit; ~25 min lost. Fix: variant-lab iOS guide/shoot script should wrap each simctl call in a watchdog (perl -e "alarm 40; exec @ARGV") and note concurrent-lab contention <!-- scout:session=404aec0f-9424-4707-8a98-21bc3f8c39b9 -->
+
 
 
 
