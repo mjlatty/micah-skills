@@ -946,3 +946,9 @@ recommendation picked: yes
 taste: chat-native reply UI used sparingly (quote + thread line only when the referent isn't right above); prompt in Orrin's white bubble, answers on the page; passed on always quoting, the in-bubble quote, answers inside the bubble and the left-side elbow quote
 final: promoted 2026-11-30 — A's log lines + K's question replies, Orrin's thread text in the system font
 after promotion (2026-11-30): "the buttons should go in the same speech bubble as the rest of the reply" (reverses round 3's N losing); "Delivered" and "Marked misread" shouldn't be all caps, then every small receipt label in sentence case
+
+## 2026-12-01 · mjlatty/orrin · visual · iOS day report (card + sheet) · round 1
+offered: A needs a look, sorted by standing (rec) · B foods first, totals grid + every food with what it added · C grouped by meaning, dots per serving · D in Orrin's words, bubble + paragraphs · E Nutrition Facts panel (challenger: density)
+picked: B · note: "I like B the best"
+recommendation picked: no
+taste: the day as the foods you ate, each with what it added, under a compact grid of totals; dense is fine when it's real, traceable numbers; passed on attention-sorted rows, drawn dots per serving, prose and the label pastiche
