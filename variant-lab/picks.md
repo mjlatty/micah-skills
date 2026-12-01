@@ -978,3 +978,10 @@ offered: A shelf, questions row over typing pills (rec) · B send arrow on quest
 picked: E · note: "I think I like E but we should stop auto-focusing the field when app opens then"
 recommendation picked: no
 taste: questions belong to reading, typing pills to writing, split by keyboard state rather than by look; open the app on the thread with the keyboard down; passed on both kinds stacked together (A, B), a question menu behind a button (C) and questions as your own bubbles (D)
+
+## 2026-12-01 · mjlatty/orrin · visual · iOS quick buttons · round 2 (final)
+offered: F E finished, edge fade + context order (rec) · G Ask Orrin at the thread's end · H questions and starts (two rows while reading) · I under the ring · J icons only (challenger: do questions need words)
+picked: H (final) · note: none
+recommendation picked: no
+taste: while reading, questions that send plus a row of usual starts that type, so logging stays one tap from launch; passed on questions alone, in-thread follow-ups, questions in the header and icon-only buttons
+final: promoted 2026-12-01 — keyboard down at launch; questions + starts while reading; typing pills while writing
