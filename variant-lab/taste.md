@@ -1,7 +1,7 @@
 # Variant lab taste
 
 ## Calibration
-visual: recommendation picked 3 of 12 rounds, partly 1 (day report r1: rec A lost to B foods-first) (log table r1+r2: kept Current over all ten, structure and copy — when asked to vary a recently-picked surface, ask what's wrong with it first) (log lab r2: challenger J won over my F; r3: rec K picked) (last 3: no, partly, yes — orrin replies ended on my rec once asked for it); OG lab also went to the bolder layout (H) over the literal reading of the note (F); moderation lab ended on J, not my F — rank the bolder structural layout above the restrained tidy-up
+visual: recommendation picked 3 of 13 rounds, partly 1 (quick buttons r1: challenger E won over rec A) (day report r1: rec A lost to B foods-first) (log table r1+r2: kept Current over all ten, structure and copy — when asked to vary a recently-picked surface, ask what's wrong with it first) (log lab r2: challenger J won over my F; r3: rec K picked) (last 3: no, partly, yes — orrin replies ended on my rec once asked for it); OG lab also went to the bolder layout (H) over the literal reading of the note (F); moderation lab ended on J, not my F — rank the bolder structural layout above the restrained tidy-up
 
 ## General
 
@@ -39,6 +39,8 @@ visual: recommendation picked 3 of 12 rounds, partly 1 (day report r1: rec A los
 - [visual] filter in place on one screen over a pushed drill-in (day report: totals grid picks the measure) · 1 for, 0 against · last 2026-12-01
 - [visual] the log's expanded table stays as shipped (boxed grid, header row, grey chevron, group under name) over every restructure and every copy/edit-cue change · 2 for, 0 against · last 2026-12-01
 - [visual] quiet edit cues (grey chevron) over accent-coloured links, pencils, footer instructions or an Edit toggle · 1 for, 0 against · last 2026-12-01
+- [visual] composer: split question buttons from typing pills by keyboard state (questions while reading, pills while writing) over stacking both kinds, a menu, or bubble-styled questions · 1 for, 0 against · last 2026-12-01
+- [visual] open the app on the thread with the keyboard down, not auto-focused · stated 2026-12-01
 
 ## Open questions
 - [visual] fewer containers: a question without a card won (2026-11-30), but the log's boxed table beat four unboxed takes (2026-12-01) — depends on whether it's a prompt or data?
