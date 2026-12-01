@@ -1,7 +1,7 @@
 # Variant lab taste
 
 ## Calibration
-visual: recommendation picked 2 of 8 rounds, partly 1 (log lab r2: challenger J won over my F) (last 3: no, partly, yes — orrin replies ended on my rec once asked for it); OG lab also went to the bolder layout (H) over the literal reading of the note (F); moderation lab ended on J, not my F — rank the bolder structural layout above the restrained tidy-up
+visual: recommendation picked 3 of 9 rounds, partly 1 (log lab r2: challenger J won over my F; r3: rec K picked) (last 3: no, partly, yes — orrin replies ended on my rec once asked for it); OG lab also went to the bolder layout (H) over the literal reading of the note (F); moderation lab ended on J, not my F — rank the bolder structural layout above the restrained tidy-up
 
 ## General
 
@@ -30,7 +30,8 @@ visual: recommendation picked 2 of 8 rounds, partly 1 (log lab r2: challenger J 
 - [visual] answer options: equal segmented row with calories in each cell, "Other"/"no" as quiet links, over wrapping pills, list rows, tiles or reply bubbles · 1 for, 0 against · last 2026-11-30
 
 - [visual] in the iOS thread, Orrin's text in the system font (same as the user's), not serif · stated 2026-11-30
-- [visual] chat-native structure: speech bubbles and reply UI (quote + connector) over cards and header lines · 1 for, 0 against · last 2026-11-30
+- [visual] chat-native structure: speech bubbles and reply UI (quote + connector) over cards and header lines · 2 for, 0 against · last 2026-11-30
+- [visual] no redundancy: show context (a quote) only when it adds something, not every time · 1 for, 0 against · last 2026-11-30
 - [visual] fewer containers: a question without a card beat four carded versions · 1 for, 0 against · last 2026-11-30
 
 ## Open questions

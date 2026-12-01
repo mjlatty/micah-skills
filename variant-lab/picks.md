@@ -938,3 +938,10 @@ offered: F question first, facts small (rec) · G A on Orrin's side (the literal
 picked: J · note: "I like J, but (1) "text" from orrin should be in white "speech" bubble, (2) we should switch all orrin text to the same system font as the user-input text, and (3) instead of making reference to the earlier message we're responding to, just display the speech bubble as a reply UI to the earlier referent"
 recommendation picked: no
 taste: no card around a question, the prompt in Orrin's white speech bubble and the answers on the page; Orrin's text in the system font like the user's (serif out); context shown the chat way, as a reply to the earlier message, not a header that names it; passed on splitting the server's sentence, the serif bubble, the boxed card and the about-header
+
+## 2026-11-30 · mjlatty/orrin · visual · iOS log lines + question cards · round 3 (final)
+offered: K quote only when it's far (rec) · L reply with a thread line, always · M quote inside the bubble · N answers inside the bubble · O quote on Orrin's side with an elbow (challenger: does the quote need to sit on the user's side)
+picked: K (final) · notes: "I is great" (no I this round; asked), then "K"
+recommendation picked: yes
+taste: chat-native reply UI used sparingly (quote + thread line only when the referent isn't right above); prompt in Orrin's white bubble, answers on the page; passed on always quoting, the in-bubble quote, answers inside the bubble and the left-side elbow quote
+final: promoted 2026-11-30 — A's log lines + K's question replies, Orrin's thread text in the system font
