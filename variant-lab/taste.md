@@ -36,7 +36,9 @@ visual: recommendation picked 3 of 10 rounds, partly 1 (day report r1: rec A los
 - [visual] small labels in sentence case, no tracked all-caps ("Delivered", "Marked misread") · stated 2026-11-30
 - [visual] fewer containers: a question without a card beat four carded versions · 1 for, 1 against (day report: carded B over bubble D) · last 2026-12-01
 - [visual] reports: show where numbers came from (each food with what it added) over a sorted verdict or prose · 1 for, 0 against · last 2026-12-01
+- [visual] the log's expanded table: keep the boxed grid with a header row (Current); vary copy and edit cues, not structure · stated 2026-12-01
 
 ## Open questions
+- [visual] fewer containers: a question without a card won (2026-11-30), but the log's boxed table beat four unboxed takes (2026-12-01) — depends on whether it's a prompt or data?
 - [visual] concrete artifacts vs plain brand: landing + app went concrete, the OG image went plain — depends on surface size?
 - [visual] density: calm full cards vs compact rows — compact spam rows (G) passed over once; orrin replies passed on dense receipt slips (C); 2026-11-30 log lab passed on always-open rows (C) too; 2026-12-01 day report picked the dense foods-first sheet (B) over calm A — density wins when it's traceable numbers in a sheet, calm wins in the thread?

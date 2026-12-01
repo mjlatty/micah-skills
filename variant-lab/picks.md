@@ -952,3 +952,9 @@ offered: A needs a look, sorted by standing (rec) · B foods first, totals grid 
 picked: B · note: "I like B the best"
 recommendation picked: no
 taste: the day as the foods you ate, each with what it added, under a compact grid of totals; dense is fine when it's real, traceable numbers; passed on attention-sorted rows, drawn dots per serving, prose and the label pastiche
+
+## 2026-12-01 · mjlatty/orrin · visual · iOS log table (expanded log line) · round 1
+offered: A under the line, no box (rec) · B settings rows · C total leads · D share bars (challenger: a drawn figure in the table) · E grid, unboxed
+picked: Current · note: "I like current the best - what I want to variant on is e.g. the copy + how we indicate editability, etc"
+recommendation picked: no
+taste: keep the boxed grid with its header row; the structure was never the question; passed on unboxed rows, iOS list rows, a total-first card, share bars and the tidied grid; next: copy and how editability shows
