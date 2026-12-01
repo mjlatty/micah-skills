@@ -32,6 +32,8 @@ visual: recommendation picked 3 of 9 rounds, partly 1 (log lab r2: challenger J 
 - [visual] in the iOS thread, Orrin's text in the system font (same as the user's), not serif · stated 2026-11-30
 - [visual] chat-native structure: speech bubbles and reply UI (quote + connector) over cards and header lines · 2 for, 0 against · last 2026-11-30
 - [visual] no redundancy: show context (a quote) only when it adds something, not every time · 1 for, 0 against · last 2026-11-30
+- [visual] a question and its answers together in one speech bubble (stated after promotion) · stated 2026-11-30
+- [visual] small labels in sentence case, no tracked all-caps ("Delivered", "Marked misread") · stated 2026-11-30
 - [visual] fewer containers: a question without a card beat four carded versions · 1 for, 0 against · last 2026-11-30
 
 ## Open questions

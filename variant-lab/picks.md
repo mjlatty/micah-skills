@@ -945,3 +945,4 @@ picked: K (final) · notes: "I is great" (no I this round; asked), then "K"
 recommendation picked: yes
 taste: chat-native reply UI used sparingly (quote + thread line only when the referent isn't right above); prompt in Orrin's white bubble, answers on the page; passed on always quoting, the in-bubble quote, answers inside the bubble and the left-side elbow quote
 final: promoted 2026-11-30 — A's log lines + K's question replies, Orrin's thread text in the system font
+after promotion (2026-11-30): "the buttons should go in the same speech bubble as the rest of the reply" (reverses round 3's N losing); "Delivered" and "Marked misread" shouldn't be all caps, then every small receipt label in sentence case
