@@ -972,3 +972,9 @@ picked: F+G (final) · notes: asked "what's your recommendation?" (F with G's in
 recommendation picked: yes (after asking)
 taste: foods-first report as shipped: totals grid that doubles as the picker, food list re-sorting in place, each food's contributions colored by standing; passed on meal-time grouping, the spreadsheet table and a bar per food
 final: promoted 2026-12-01 — F's sheet and card with G's in-place filter replace the day report
+
+## 2026-12-01 · mjlatty/orrin · visual · iOS quick buttons (questions that send vs pills that type) · round 1
+offered: A shelf, questions row over typing pills (rec) · B send arrow on question pills · C ask button + panel in the bar · D ready-made brass bubbles · E while reading, questions only with the keyboard down (challenger: buttons over the thread while reading)
+picked: E · note: "I think I like E but we should stop auto-focusing the field when app opens then"
+recommendation picked: no
+taste: questions belong to reading, typing pills to writing, split by keyboard state rather than by look; open the app on the thread with the keyboard down; passed on both kinds stacked together (A, B), a question menu behind a button (C) and questions as your own bubbles (D)
