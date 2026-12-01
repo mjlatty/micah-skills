@@ -355,6 +355,8 @@
 - [ ] `2026-11-30` `tripoli` `#ips-crash-grep-dumps-json` — grep -A40 on a simulator .ips crash report (one-line JSON threads) dumped ~10k tokens of every thread; Fix: parse with python json, print only the triggered thread symbol/sourceFile/sourceLine for top 8 frames <!-- scout:session=c4432f6b-bdc7-4d8a-be8b-011930220fa7 -->
 - [ ] `2026-11-30` `kinshasa-v1` `#ios-lab-simctl-launch-hang` — variant-lab iOS shoot.sh: simctl launch hung 18+ min while another workspace ran its own lab on a second simulator; background job hit its time limit; ~25 min lost. Fix: variant-lab iOS guide/shoot script should wrap each simctl call in a watchdog (perl -e "alarm 40; exec @ARGV") and note concurrent-lab contention <!-- scout:session=404aec0f-9424-4707-8a98-21bc3f8c39b9 -->
 - [ ] `2026-12-01` `buffalo-v1` `#orrin-thursday-seed-no-pill-history` — ThursdaySeed messages have no envelope/status parsed, so composer pills in -OrrinThursday screenshots are new-user starters and "squat" drafts show nothing; cost one extra build+probe round in the quick-buttons lab; Fix: QuickLabHistory-style sample PillIndex under -OrrinThursday (or note in ios/README launch args) <!-- scout:session=fc24d721-c925-4a48-80e5-b59da14ae9b5 -->
+- [ ] `2026-12-01` `san-juan` `#zsh-grep-include-glob` — unquoted grep --include=*.php fails under zsh ("no matches found"), twice this session; the second time the empty file list made `php artisan test $files` run the full 1031-test suite (131s) against the user's no-full-suite rule; Fix: always quote --include='*.php' and guard `[ -n "$files" ]` before passing a computed list to a test runner <!-- scout:session=507411f4-e643-4de2-a55f-6795baba56dd -->
+
 
 
 
