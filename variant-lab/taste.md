@@ -1,7 +1,7 @@
 # Variant lab taste
 
 ## Calibration
-visual: recommendation picked 3 of 10 rounds, partly 1 (day report r1: rec A lost to B foods-first) (log lab r2: challenger J won over my F; r3: rec K picked) (last 3: no, partly, yes — orrin replies ended on my rec once asked for it); OG lab also went to the bolder layout (H) over the literal reading of the note (F); moderation lab ended on J, not my F — rank the bolder structural layout above the restrained tidy-up
+visual: recommendation picked 3 of 11 rounds, partly 1 (day report r1: rec A lost to B foods-first) (log table r1: kept Current over all five — check whether Current is already right before restructuring) (log lab r2: challenger J won over my F; r3: rec K picked) (last 3: no, partly, yes — orrin replies ended on my rec once asked for it); OG lab also went to the bolder layout (H) over the literal reading of the note (F); moderation lab ended on J, not my F — rank the bolder structural layout above the restrained tidy-up
 
 ## General
 
