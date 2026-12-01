@@ -958,3 +958,10 @@ offered: A under the line, no box (rec) · B settings rows · C total leads · D
 picked: Current · note: "I like current the best - what I want to variant on is e.g. the copy + how we indicate editability, etc"
 recommendation picked: no
 taste: keep the boxed grid with its header row; the structure was never the question; passed on unboxed rows, iOS list rows, a total-first card, share bars and the tidied grid; next: copy and how editability shows
+
+## 2026-12-01 · mjlatty/orrin · visual · iOS log table (expanded log line) · round 2 (final)
+offered: F says how it was counted (rec) · G tinted names + reply hint · H disclosure column · I pencil · J edit button (challenger: hidden edit cues)
+picked: Current (final) · note: "I think I like current the best"
+recommendation picked: no
+taste: today's table is right: header row, grey chevron after an editable name, group under it, "–" for no amount; passed on provenance lines, brass link names, footer hints, a chevron column, pencils and an Edit toggle
+final: no change promoted; lab taken down 2026-12-01

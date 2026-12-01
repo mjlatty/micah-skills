@@ -1,7 +1,7 @@
 # Variant lab taste
 
 ## Calibration
-visual: recommendation picked 3 of 11 rounds, partly 1 (day report r1: rec A lost to B foods-first) (log table r1: kept Current over all five — check whether Current is already right before restructuring) (log lab r2: challenger J won over my F; r3: rec K picked) (last 3: no, partly, yes — orrin replies ended on my rec once asked for it); OG lab also went to the bolder layout (H) over the literal reading of the note (F); moderation lab ended on J, not my F — rank the bolder structural layout above the restrained tidy-up
+visual: recommendation picked 3 of 12 rounds, partly 1 (day report r1: rec A lost to B foods-first) (log table r1+r2: kept Current over all ten, structure and copy — when asked to vary a recently-picked surface, ask what's wrong with it first) (log lab r2: challenger J won over my F; r3: rec K picked) (last 3: no, partly, yes — orrin replies ended on my rec once asked for it); OG lab also went to the bolder layout (H) over the literal reading of the note (F); moderation lab ended on J, not my F — rank the bolder structural layout above the restrained tidy-up
 
 ## General
 
@@ -36,7 +36,8 @@ visual: recommendation picked 3 of 11 rounds, partly 1 (day report r1: rec A los
 - [visual] small labels in sentence case, no tracked all-caps ("Delivered", "Marked misread") · stated 2026-11-30
 - [visual] fewer containers: a question without a card beat four carded versions · 1 for, 1 against (day report: carded B over bubble D) · last 2026-12-01
 - [visual] reports: show where numbers came from (each food with what it added) over a sorted verdict or prose · 1 for, 0 against · last 2026-12-01
-- [visual] the log's expanded table: keep the boxed grid with a header row (Current); vary copy and edit cues, not structure · stated 2026-12-01
+- [visual] the log's expanded table stays as shipped (boxed grid, header row, grey chevron, group under name) over every restructure and every copy/edit-cue change · 2 for, 0 against · last 2026-12-01
+- [visual] quiet edit cues (grey chevron) over accent-coloured links, pencils, footer instructions or an Edit toggle · 1 for, 0 against · last 2026-12-01
 
 ## Open questions
 - [visual] fewer containers: a question without a card won (2026-11-30), but the log's boxed table beat four unboxed takes (2026-12-01) — depends on whether it's a prompt or data?
