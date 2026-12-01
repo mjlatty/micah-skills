@@ -965,3 +965,10 @@ picked: Current (final) · note: "I think I like current the best"
 recommendation picked: no
 taste: today's table is right: header row, grey chevron after an editable name, group under it, "–" for no amount; passed on provenance lines, brass link names, footer hints, a chevron column, pencils and an Edit toggle
 final: no change promoted; lab taken down 2026-12-01
+
+## 2026-12-01 · mjlatty/orrin · visual · iOS day report (card + sheet) · round 2 (final)
+offered: F B finished (rec) · G pick a measure, grid filters the list in place (challenger: in-place filter over a pushed drill-in) · H by time of day · I food table · J bars per food
+picked: F+G (final) · notes: asked "what's your recommendation?" (F with G's in-place filter), then "lets do it"
+recommendation picked: yes (after asking)
+taste: foods-first report as shipped: totals grid that doubles as the picker, food list re-sorting in place, each food's contributions colored by standing; passed on meal-time grouping, the spreadsheet table and a bar per food
+final: promoted 2026-12-01 — F's sheet and card with G's in-place filter replace the day report

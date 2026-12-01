@@ -35,7 +35,8 @@ visual: recommendation picked 3 of 12 rounds, partly 1 (day report r1: rec A los
 - [visual] a question and its answers together in one speech bubble (stated after promotion) · stated 2026-11-30
 - [visual] small labels in sentence case, no tracked all-caps ("Delivered", "Marked misread") · stated 2026-11-30
 - [visual] fewer containers: a question without a card beat four carded versions · 1 for, 1 against (day report: carded B over bubble D) · last 2026-12-01
-- [visual] reports: show where numbers came from (each food with what it added) over a sorted verdict or prose · 1 for, 0 against · last 2026-12-01
+- [visual] reports: show where numbers came from (each food with what it added) over a sorted verdict, prose, meal-time grouping or a spreadsheet · 2 for, 0 against · last 2026-12-01
+- [visual] filter in place on one screen over a pushed drill-in (day report: totals grid picks the measure) · 1 for, 0 against · last 2026-12-01
 - [visual] the log's expanded table stays as shipped (boxed grid, header row, grey chevron, group under name) over every restructure and every copy/edit-cue change · 2 for, 0 against · last 2026-12-01
 - [visual] quiet edit cues (grey chevron) over accent-coloured links, pencils, footer instructions or an Edit toggle · 1 for, 0 against · last 2026-12-01
 
