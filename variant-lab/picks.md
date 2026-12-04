@@ -1004,3 +1004,9 @@ picked: K · note: "I like K - lets see how that design pattern would affect oth
 recommendation picked: yes
 taste: the building itself carries the season color (one bold colored church front) plus one colored band; passed on color as a framed window, a full-color hero field, color only as horizontal strata, and color throughout the page
 next: carrying K's pattern to the rest of the site (dev-only ?style=k preview), landing not yet promoted
+
+## 2026-12-04 · mjlatty/breezyfees · visual · landing page (whole) · round 1
+offered: A underpaid line, remittance first (rec) · B split desk, today's story split and shorter · C three acts, amount/insurers/proof with sticky index · D plans ladder, page as price list · E tool only (challenger: does the homepage need a story)
+picked: C · note: "I like C the best"
+recommendation picked: no
+taste: the homepage built like the code page, three questions answered in order (the amount, what insurers pay against it, why it's this amount and what proves it), a sticky index naming them with their answers, the formula worked from the CMS file rows; passed on the remittance-first hero, a tidied split version of today, the price-list structure and the tool-only page
