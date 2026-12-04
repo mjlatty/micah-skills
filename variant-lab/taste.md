@@ -1,7 +1,7 @@
 # Variant lab taste
 
 ## Calibration
-visual: recommendation picked 4 of 16 rounds, partly 2 (daily-office landing r1: rec A picked, lukewarm; r2: F+J, rec + challenger) (quick buttons r1: challenger E over rec A; r2: H, my #3, over rec F — the one that kept a cost low (one-tap logging) beat the purer take) (day report r1: rec A lost to B foods-first) (log table r1+r2: kept Current over all ten, structure and copy — when asked to vary a recently-picked surface, ask what's wrong with it first) (log lab r2: challenger J won over my F; r3: rec K picked) (last 3: yes, yes, partly); OG lab also went to the bolder layout (H) over the literal reading of the note (F); moderation lab ended on J, not my F — rank the bolder structural layout above the restrained tidy-up
+visual: recommendation picked 5 of 17 rounds, partly 2 (daily-office landing r1: rec A, lukewarm; r2: F+J, rec + challenger; r3: rec K) (quick buttons r1: challenger E over rec A; r2: H, my #3, over rec F — the one that kept a cost low (one-tap logging) beat the purer take) (day report r1: rec A lost to B foods-first) (log table r1+r2: kept Current over all ten, structure and copy — when asked to vary a recently-picked surface, ask what's wrong with it first) (log lab r2: challenger J won over my F; r3: rec K picked) (last 3: yes, partly, yes); OG lab also went to the bolder layout (H) over the literal reading of the note (F); moderation lab ended on J, not my F — rank the bolder structural layout above the restrained tidy-up
 
 ## General
 
@@ -46,8 +46,8 @@ visual: recommendation picked 4 of 16 rounds, partly 2 (daily-office landing r1:
 ## mjlatty/daily-office
 - [visual] landing: straight angles (gables, 45° cuts) over Gothic arches, a plain ruled grid, centered nave symmetry · 1 for, 0 against · last 2026-12-04
 - [visual] landing: light calm ground over a dark dramatic hero (challenger lost) · 1 for, 0 against · last 2026-12-04
-- [visual] landing: one bold, unmistakable building (heavy lines, cross, ground line) over faint hairline outlines or motifs on every box · 1 for, 0 against · last 2026-12-04
-- [visual] landing: the season's color as large flat fields over a restrained accent only (challenger won, mixed) · 1 for, 0 against · last 2026-12-04
+- [visual] landing: one bold, unmistakable building (heavy lines, cross, ground line) that itself carries the color, over faint outlines, motifs on every box, or color framed in a window · 2 for, 0 against · last 2026-12-04
+- [visual] landing: the season's color as large flat fields over a restrained accent only — but a moderate amount: the building + one band, not color throughout (O lost) or a full-color hero (M lost) · 2 for, 0 against · last 2026-12-04
 - [visual] landing: left-aligned hero with phone beside over centered hero (nave D r1, roofline H r2 both lost) · 2 for, 0 against · last 2026-12-04
 - [visual] design language: EB Garamond + Inter, seasonal liturgical accent color, light/dark appearance
 

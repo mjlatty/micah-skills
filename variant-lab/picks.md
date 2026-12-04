@@ -997,3 +997,10 @@ offered: F bold church front — filled gable, 2px lines, cross, ground line, ph
 picked: F+J · note: "lets try an f+j combo"
 recommendation picked: partly
 taste: a bold, unmistakable church building (heavy lines, cross, ground line) plus the season's color in large flat fields; passed on the pared-down A, page-scale rooflines with a centered hero, and cut-corner blocks
+
+## 2026-12-04 · mjlatty/daily-office · visual · landing page · round 3
+offered: K colored church front — F's building filled with the season field, deeper outline + cross, colored "Try it first" band (rec) · L colored window, neutral building with a season-color west window · M color field hero, white church drawn on it · N altar frontal, neutral building on a season-color band · O season throughout, alternating full/pale season bands (challenger: how much color)
+picked: K · note: "I like K - lets see how that design pattern would affect other pages too"
+recommendation picked: yes
+taste: the building itself carries the season color (one bold colored church front) plus one colored band; passed on color as a framed window, a full-color hero field, color only as horizontal strata, and color throughout the page
+next: carrying K's pattern to the rest of the site (dev-only ?style=k preview), landing not yet promoted
