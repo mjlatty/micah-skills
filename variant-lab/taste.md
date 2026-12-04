@@ -1,7 +1,7 @@
 # Variant lab taste
 
 ## Calibration
-visual: recommendation picked 3 of 14 rounds, partly 1 (quick buttons r1: challenger E over rec A; r2: H, my #3, over rec F — the one that kept a cost low (one-tap logging) beat the purer take) (day report r1: rec A lost to B foods-first) (log table r1+r2: kept Current over all ten, structure and copy — when asked to vary a recently-picked surface, ask what's wrong with it first) (log lab r2: challenger J won over my F; r3: rec K picked) (last 3: no, partly, yes — orrin replies ended on my rec once asked for it); OG lab also went to the bolder layout (H) over the literal reading of the note (F); moderation lab ended on J, not my F — rank the bolder structural layout above the restrained tidy-up
+visual: recommendation picked 4 of 15 rounds, partly 1 (daily-office landing r1: rec A picked, lukewarm) (quick buttons r1: challenger E over rec A; r2: H, my #3, over rec F — the one that kept a cost low (one-tap logging) beat the purer take) (day report r1: rec A lost to B foods-first) (log table r1+r2: kept Current over all ten, structure and copy — when asked to vary a recently-picked surface, ask what's wrong with it first) (log lab r2: challenger J won over my F; r3: rec K picked) (last 3: partly, yes, yes); OG lab also went to the bolder layout (H) over the literal reading of the note (F); moderation lab ended on J, not my F — rank the bolder structural layout above the restrained tidy-up
 
 ## General
 
@@ -42,6 +42,11 @@ visual: recommendation picked 3 of 14 rounds, partly 1 (quick buttons r1: challe
 - [visual] composer: split by keyboard state — while reading, questions that send + one row of usual starts; while writing, typing pills — over stacking both while writing, a menu, bubble questions, header or in-thread questions, icon-only · 2 for, 0 against · last 2026-12-01
 - [visual] keep the common action one tap away when a change adds a step (picked starts row to offset no auto-focus) · 1 for, 0 against · last 2026-12-01
 - [visual] open the app on the thread with the keyboard down, not auto-focused · stated 2026-12-01
+
+## mjlatty/daily-office
+- [visual] landing: straight angles (gables, 45° cuts) over Gothic arches, a plain ruled grid, centered nave symmetry · 1 for, 0 against · last 2026-12-04
+- [visual] landing: light calm ground over a dark dramatic hero (challenger lost) · 1 for, 0 against · last 2026-12-04
+- [visual] design language: EB Garamond + Inter, seasonal liturgical accent color, light/dark appearance
 
 ## Open questions
 - [visual] fewer containers: a question without a card won (2026-11-30), but the log's boxed table beat four unboxed takes (2026-12-01) — depends on whether it's a prompt or data?

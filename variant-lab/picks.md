@@ -985,3 +985,9 @@ picked: H (final) · note: none
 recommendation picked: no
 taste: while reading, questions that send plus a row of usual starts that type, so logging stays one tap from launch; passed on questions alone, in-thread follow-ups, questions in the header and icon-only buttons
 final: promoted 2026-12-01 — keyboard down at launch; questions + starts while reading; typing pills while writing
+
+## 2026-12-04 · mjlatty/daily-office · visual · landing page (boxier, minimal, church-architecture lines) · round 1
+offered: A gable and chamfer — roofline over hero phone, roof lines over section heads, 45° cut corners (rec) · B Gothic lancet arches · C cloister grid, ruled cells, zero radius · D nave axis, centered, numbered bays · E church of light, dark concrete wall + cross of light (challenger: dark, dramatic surfaces)
+picked: A · note: "I like A the best but not totally in love"
+recommendation picked: yes
+taste: straight angles and a recognizable church form over arches, a plain ruled grid, ceremonial symmetry or dark drama; light calm ground kept; something in A's execution still off (unstated)
