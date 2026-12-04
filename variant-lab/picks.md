@@ -991,3 +991,9 @@ offered: A gable and chamfer — roofline over hero phone, roof lines over secti
 picked: A · note: "I like A the best but not totally in love"
 recommendation picked: yes
 taste: straight angles and a recognizable church form over arches, a plain ruled grid, ceremonial symmetry or dark drama; light calm ground kept; something in A's execution still off (unstated)
+
+## 2026-12-04 · mjlatty/daily-office · visual · landing page · round 2
+offered: F bold church front — filled gable, 2px lines, cross, ground line, phone as window (rec) · G quiet gable · H roofline bands, centered · I chamfer only, filled cut-corner blocks · J vestment color — church front + bands as flat season-color fields (challenger: bold liturgical color)
+picked: F+J · note: "lets try an f+j combo"
+recommendation picked: partly
+taste: a bold, unmistakable church building (heavy lines, cross, ground line) plus the season's color in large flat fields; passed on the pared-down A, page-scale rooflines with a centered hero, and cut-corner blocks
