@@ -1019,4 +1019,4 @@ taste: the building motif was liked in the lab but not when lived with; keep K's
 offered: A same file, iPhone and Mac (rec) · B today's note is the page · C one thought, start to file (scroll story) · D day, week, month, year bands · E plain words, no product (challenger: plain brand vs concrete product)
 picked: none · note: "these are all annoying and LLM-y"
 recommendation picked: no
-taste: (pending the user's reading) rejected every concept-driven take: page-as-markdown conceit, scrollytelling, name-as-structure, small-press pastiche, and the dense comparison page; all five kept the site's serif two-tone headlines, tracked kickers and clever section titles
+taste: stated after: all five tells were annoying (conceits, formula headlines, invented details, nervous disclaimers, the serif/kicker/sage look, Current included); likes Linear and iA Writer. Rejected every concept-driven take: page-as-markdown conceit, scrollytelling, name-as-structure, small-press pastiche, and the dense comparison page; all five kept the site's serif two-tone headlines, tracked kickers and clever section titles
