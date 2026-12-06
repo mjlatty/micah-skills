@@ -11,6 +11,9 @@ visual: recommendation picked 5 of 17 rounds, partly 2 (daily-office landing r1:
 - [visual] dark navy only for the answer artifacts (price card, commercial benchmarks) · stated 2026-11-07
 - [visual] landing: problem-first remittance hero passed over once in favour of the three-act structure (2026-12-04), after winning a section pick on 2026-11-06 · 1 for, 1 against
 
+## mjlatty/dwmy
+- [visual] landing page: all five concept-driven whole-page takes rejected as "annoying and LLM-y" (2026-12-06); cleverness itself is the problem, not which concept · 1 round · last 2026-12-06
+
 ## mjlatty/linkfount-tall
 - [visual] one page with current state visible over tabs (settings: one quiet page; moderation: tabs lost) · 2 for, 0 against · last 2026-11-25
 - [visual] persistent left index (status, jump links with counts) beside the content over a top status band or tiles (settings index; moderation J) · 2 for, 0 against · last 2026-11-25

@@ -1014,3 +1014,9 @@ taste: the homepage built like the code page, three questions answered in order 
 ## 2026-12-06 · mjlatty/daily-office · visual · after promotion preview (stated)
 note: "I don't really like the colored "church" illustrations - get rid of those"; "make the UI for the prayer pages more minimal - I don't like that we have the app mockup and similar clutter in that view, makes us look cheap and spammy"
 taste: the building motif was liked in the lab but not when lived with; keep K's square, quiet system and season-color fields, drop the drawings; prayer pages carry no marketing
+
+## 2026-12-06 · mjlatty/dwmy · visual · landing page (whole page) · round 1
+offered: A same file, iPhone and Mac (rec) · B today's note is the page · C one thought, start to file (scroll story) · D day, week, month, year bands · E plain words, no product (challenger: plain brand vs concrete product)
+picked: none · note: "these are all annoying and LLM-y"
+recommendation picked: no
+taste: (pending the user's reading) rejected every concept-driven take: page-as-markdown conceit, scrollytelling, name-as-structure, small-press pastiche, and the dense comparison page; all five kept the site's serif two-tone headlines, tracked kickers and clever section titles
