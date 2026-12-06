@@ -1010,3 +1010,7 @@ offered: A underpaid line, remittance first (rec) · B split desk, today's story
 picked: C · note: "I like C the best"
 recommendation picked: no
 taste: the homepage built like the code page, three questions answered in order (the amount, what insurers pay against it, why it's this amount and what proves it), a sticky index naming them with their answers, the formula worked from the CMS file rows; passed on the remittance-first hero, a tidied split version of today, the price-list structure and the tool-only page
+
+## 2026-12-06 · mjlatty/daily-office · visual · after promotion preview (stated)
+note: "I don't really like the colored "church" illustrations - get rid of those"; "make the UI for the prayer pages more minimal - I don't like that we have the app mockup and similar clutter in that view, makes us look cheap and spammy"
+taste: the building motif was liked in the lab but not when lived with; keep K's square, quiet system and season-color fields, drop the drawings; prayer pages carry no marketing

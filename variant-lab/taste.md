@@ -52,7 +52,8 @@ visual: recommendation picked 5 of 17 rounds, partly 2 (daily-office landing r1:
 ## mjlatty/daily-office
 - [visual] landing: straight angles (gables, 45° cuts) over Gothic arches, a plain ruled grid, centered nave symmetry · 1 for, 0 against · last 2026-12-04
 - [visual] landing: light calm ground over a dark dramatic hero (challenger lost) · 1 for, 0 against · last 2026-12-04
-- [visual] landing: one bold, unmistakable building (heavy lines, cross, ground line) that itself carries the color, over faint outlines, motifs on every box, or color framed in a window · 2 for, 0 against · last 2026-12-04
+- [visual] no drawn church illustrations (colored church fronts) — removed site-wide after living with K · stated 2026-12-06 (reverses the r2/r3 'bold building' picks)
+- [visual] prayer pages: nothing but the prayers — no app mockup, beta CTA or floating banner ("looks cheap and spammy") · stated 2026-12-06
 - [visual] landing: the season's color as large flat fields over a restrained accent only — but a moderate amount: the building + one band, not color throughout (O lost) or a full-color hero (M lost) · 2 for, 0 against · last 2026-12-04
 - [visual] landing: left-aligned hero with phone beside over centered hero (nave D r1, roofline H r2 both lost) · 2 for, 0 against · last 2026-12-04
 - [visual] design language: EB Garamond + Inter, seasonal liturgical accent color, light/dark appearance
