@@ -1020,3 +1020,9 @@ offered: A same file, iPhone and Mac (rec) · B today's note is the page · C on
 picked: none · note: "these are all annoying and LLM-y"
 recommendation picked: no
 taste: stated after: all five tells were annoying (conceits, formula headlines, invented details, nervous disclaimers, the serif/kicker/sage look, Current included); likes Linear and iA Writer. Rejected every concept-driven take: page-as-markdown conceit, scrollytelling, name-as-structure, small-press pastiche, and the dense comparison page; all five kept the site's serif two-tone headlines, tracked kickers and clever section titles
+
+## 2026-12-06 · mjlatty/breezyfees · visual · landing page (whole) · round 2
+offered: F proof up front (rec) · G top bar, full-width acts · H C finished · I insurers first acts · J acts as tabs (challenger: tabs on the homepage)
+picked: none · note: "these are all annoying and LLM-y"
+recommendation picked: no
+taste: (pending the user's answer on what reads LLM-y) rejected all five; likely suspects: every heading a question, italic quoted questions, gold second-half headlines, copy that narrates the page, numbers repeated in every label
