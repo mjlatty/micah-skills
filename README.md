@@ -9,6 +9,7 @@ Agent skills, kept in one place and installed into whichever harnesses are on th
 | `icp-definition` | Ranked, evidence-based customer profiles, written to the project as an `icps/` folder |
 | `linked-prs` | Remembers the PRs a workspace opened, so a request about "the linked PRs" reaches every one of them, not just the checked-out branch's PR |
 | `monetization-strategy` | Ranked revenue paths with unit economics, scoped to a solo founder's constraints |
+| `ploi-script` | Root-level server changes as guarded, idempotent scripts you paste into Ploi, with every edit dry-run against the live file first |
 | `post-deploy-checklist` | Captures manual post-deploy steps into a durable file that `pr-description` renders into the PR body |
 | `pr-description` | Skimmable PR bodies covering why the change exists, the business context and concepts behind it, its tradeoffs, and its risks |
 | `product-changelog` | User-facing feature announcements from a branch |
