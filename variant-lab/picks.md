@@ -1032,3 +1032,9 @@ offered: F dark, Linear-style (rec) · G light, iA Writer-style column · H shor
 picked: F · note: "F, but light and with an academic/literary serif font. Update the app screenshots, yeah, they're very weak right now. Pick a nice accent color"
 recommendation picked: partly (F, with light + serif changes)
 taste: F's plain structure (left hero, hairline panel around one big screenshot, hairline grids, cropped real screens, mono file list) and plain copy; but light, set in a literary serif; demo note content in screenshots was weak; passed on the iA single column, the short page, the alternating tour and the old look with new words
+
+## 2026-12-12 · mjlatty/dwmy · visual · landing page (whole page) · round 3
+offered: K Newsreader, warm paper (rec) · L Garamond heads, Inter text · M Source Serif, white, ruled · N Caslon heads, cream · O light page, dark hero panel (challenger: was F's dark panel part of the appeal)
+picked: L · note: "L, but I'd rather the mock go to the right of the herok instead of full width below it"
+recommendation picked: no
+taste: serif for headings only with Inter for text, on pure white, over serif-everywhere (K, M), cream/warm paper (K, N) and the dark panel (O); hero as a split with the screenshot beside the copy, not a full-width panel below
