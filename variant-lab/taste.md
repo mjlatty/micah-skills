@@ -15,6 +15,8 @@ visual: recommendation picked 5 of 17 rounds, partly 2 (daily-office landing r1:
 ## mjlatty/dwmy
 - [visual] landing page like Linear / iA Writer: plain, direct, product-first · stated 2026-12-06
 - [any] no LLM tells: no page-wide conceits, no two-beat formula headlines or cute section titles, no invented vignettes, no scattered disclaimers · stated 2026-12-06
+- [visual] landing: F's structure (hairline panel round one big screenshot, hairline grids, cropped real screens, mono file list), light, with an academic/literary serif · stated 2026-12-12
+- [visual] app screenshots need plain, realistic demo content (literary vignettes read weak) · stated 2026-12-12
 - [visual] the current site's look (serif two-tone headlines, tracked caps kickers with rule, sage, dotted paper) reads as LLM-y too · stated 2026-12-06
 
 ## mjlatty/linkfount-tall

@@ -1026,3 +1026,9 @@ offered: F proof up front (rec) · G top bar, full-width acts · H C finished ·
 picked: none · note: "these are all annoying and LLM-y"
 recommendation picked: no
 taste: (pending the user's answer on what reads LLM-y) rejected all five; likely suspects: every heading a question, italic quoted questions, gold second-half headlines, copy that narrates the page, numbers repeated in every label
+
+## 2026-12-12 · mjlatty/dwmy · visual · landing page (whole page) · round 2
+offered: F dark, Linear-style (rec) · G light, iA Writer-style column · H short page · I light product tour · J current look, plain copy (challenger: is it the look or the writing)
+picked: F · note: "F, but light and with an academic/literary serif font. Update the app screenshots, yeah, they're very weak right now. Pick a nice accent color"
+recommendation picked: partly (F, with light + serif changes)
+taste: F's plain structure (left hero, hairline panel around one big screenshot, hairline grids, cropped real screens, mono file list) and plain copy; but light, set in a literary serif; demo note content in screenshots was weak; passed on the iA single column, the short page, the alternating tour and the old look with new words
