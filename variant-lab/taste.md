@@ -6,9 +6,10 @@ visual: recommendation picked 5 of 17 rounds, partly 2 (daily-office landing r1:
 ## General
 
 ## mjlatty/breezyfees
+- [visual] three-act structure itself kept on the landing page; only its copy was rejected (2026-12-12)
 - [visual] pages run as the code page does: answer, then what to collect, then why and proof, signposted by questions (code page flow F; landing r1 C) · 2 for, 0 against · last 2026-12-04
 - [visual] show the proof worked: formula from the CMS file rows, evidence ledgers, over a citation as headline · 2 for, 0 against · last 2026-12-04
-- [any] copy must not read as LLM-written; round 2 of the landing lab rejected whole as "annoying and LLM-y" · stated 2026-12-06
+- [any] no LLM-y copy: headings not all questions, no italic quoted questions, no gold/accent half on every headline, no copy narrating the layout ("Here is…", "the card above"), each number shown once · stated 2026-12-12
 - [visual] dark navy only for the answer artifacts (price card, commercial benchmarks) · stated 2026-11-07
 - [visual] landing: problem-first remittance hero passed over once in favour of the three-act structure (2026-12-04), after winning a section pick on 2026-11-06 · 1 for, 1 against
 

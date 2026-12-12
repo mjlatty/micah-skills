@@ -1043,3 +1043,4 @@ after pick (2026-12-12): "I like L. but hero should be \"Periodic\" instead of \
 after pick (2026-12-12): hero copy settled by the user: "Periodic notes with the right frills." / "The new home for your jots, thoughts, and scribbles." (their own lines; character over plain description in the hero)
 after pick (2026-12-12): accent: "I think I'd rather we use a blue or green accent color instead of rust"; shown Slate / Midnight / Forest, picked Slate (#336a8a, my rec)
 final: promoted 2026-12-12 — L (Inter heads in the wordmark's weight, white, hero split, Slate accent) with the owner's hero copy; share sheet moved from "ways to open" to features; lab taken down
+clarified 2026-12-12: "I mean 1-4" — the LLM-y parts were: every heading a question plus italic quoted questions; the gold second half on every headline; copy that narrates the page; numbers crammed into every label and repeated. Not the three-act structure.
