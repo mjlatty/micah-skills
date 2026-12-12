@@ -361,6 +361,10 @@
 - [ ] `2026-12-04` `malabo` `#artisan-serve-redis-missing-login-500` — breezyfees worktree on Valet: CLI and FPM PHP 8.5 lack phpredis, CACHE_STORE=redis made the homepage silently drop its commercial section (caught exception, only in laravel.log); ~6 calls to diagnose. Fix: run/valet skill should set CACHE_STORE=file in a fresh worktree .env when `php -m` lacks redis <!-- scout:session=f55a217a-8757-4479-ad20-ac50b1fbfca2 -->
 - [ ] `2026-12-04` `denver` `#workspace-vendor-empty-flux-auth` — new Conductor workspace had vendor/ with empty package dirs (no autoload/bin); composer install fails 401 on flux-pro since ~/.composer/auth.json has no fluxui creds; measured cost ~6 tool calls; Fix: setup script clones vendor from a sibling workspace with identical composer.lock (cp -Rc) or add fluxui creds to global auth.json <!-- scout:session=523dc312-2781-4eec-b896-a9974ec1c18f -->
 - [ ] `2026-12-04` `houston` `#variant-lab-shoot-no-lazy-scroll` — shoot.mjs captures before lazy-loaded images load (gallery screenshots blank); all 5 workers wrote their own scroll+dark scripts (~5 duplicate scripts, one worker hit a timeout). Fix: shoot.mjs scrolls the page before capture and takes a --dark flag (colorScheme dark) <!-- scout:session=1670b4cf-1dcf-4738-bd31-4b2d500ff2cb -->
+- [ ] `2026-12-12` `whitehorse` `#private-serve-port-collision` — memory note suggests artisan serve on :8765 for screenshots; another workspace already held it, so my server failed silently and screenshots showed a 404 from the other app; ~3 tool calls lost; Fix: pick a free port (lsof -i) and check serve.log for "Address already in use" before shooting <!-- scout:session=c222766d-72d2-4612-9714-e44eb890b71d -->
+- [ ] `2026-12-12` `melbourne` `#simctl-boot-ambiguous-name` — `xcrun simctl boot "iPhone 17 Pro"` exits 22 silently when two devices share the name (dwmy marketing capture); cost: one wasted background run + diagnosis; Fix: capture skill/CLAUDE.md should boot by UDID (`xcrun simctl list devices available | grep` first) and `simctl bootstatus` before capture <!-- scout:session=d7853012-ced7-4eeb-8086-7ae2924f5b9f -->
+
+
 
 
 
