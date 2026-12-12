@@ -21,7 +21,7 @@ visual: recommendation picked 5 of 17 rounds, partly 2 (daily-office landing r1:
 - [visual] dwmy accent: blue or green over rust; picked Slate #336a8a · stated 2026-12-12
 - [visual] pure white over cream/warm paper · 1 for, 0 against · last 2026-12-12
 - [visual] hero split: screenshot beside the copy over a full-width panel below · stated 2026-12-12
-- [visual] app screenshot demo notes: jotted thoughts, ideas, quotes, a saved link (a scratchpad), not logistics and not literary vignettes · stated 2026-12-12
+- [visual] app screenshot demo notes: shaped like the owner's real notes (flat, no sections; terse tasks with nested subtasks, stray codes, a command, a pasted passage, loose ideas), from examples they gave (repo: docs/copywriting/demo-note-examples.md); not literary vignettes, not tidy logistics · stated 2026-12-12
 - [visual] the current site's look (serif two-tone headlines, tracked caps kickers with rule, sage, dotted paper) reads as LLM-y too · stated 2026-12-06
 
 ## mjlatty/linkfount-tall
