@@ -14,8 +14,9 @@ visual: recommendation picked 5 of 17 rounds, partly 2 (daily-office landing r1:
 
 ## mjlatty/dwmy
 - [visual] landing page like Linear / iA Writer: plain, direct, product-first · stated 2026-12-06
+- [any] hero copy: the owner writes their own lines with some character ("Periodic notes with the right frills."); offer options in that spirit, don't flatten to labels · stated 2026-12-12
 - [any] no LLM tells: no page-wide conceits, no two-beat formula headlines or cute section titles, no invented vignettes, no scattered disclaimers · stated 2026-12-06
-- [visual] landing: F's structure (hairline grids, cropped real screens, mono file list), light, literary serif · stated 2026-12-12
+- [visual] landing (final, promoted 2026-12-12): F's structure (hairline grids, cropped real screens, mono file list), light, white, Inter headings in the wordmark's weight; the literary-serif request didn't survive the final pick · stated 2026-12-12
 - [visual] headings in the wordmark's face (heavy, tight Inter), Inter text, pure white; the literary serif lasted one round (L picked, then 'use the same font for titles as the site title') · stated 2026-12-12
 - [visual] dwmy accent: blue or green over rust; picked Slate #336a8a · stated 2026-12-12
 - [visual] pure white over cream/warm paper · 1 for, 0 against · last 2026-12-12
