@@ -368,6 +368,8 @@
 - [ ] `2026-12-12` `melbourne` `#simulator-cross-workspace-shutdown` — another Conductor workspace ran `xcrun simctl shutdown all` (per CLAUDE.md one-simulator rule) mid-way through dwmy marketing capture, killing it (exit 148); cost: one partial capture + diagnosis; Fix: capture script / CLAUDE.md: take a lock file (e.g. ~/.cache/dwmy-simulator.lock) around simulator use so workspaces queue instead of shutting each other down <!-- scout:session=d7853012-ced7-4eeb-8086-7ae2924f5b9f -->
 - [ ] `2026-12-12` `ashgabat-v2` `#run-app-flux-auth-missing` — fresh Conductor worktree: composer install 401s on Flux Pro (no auth.json in worktree), vite build fails on missing flux.css; ~3 tool calls. Fix: run-app skill cold-start should cp ~/Code/linkfount-tall/auth.json (gitignored) before composer install <!-- scout:session=87ab61c8-6631-47ae-9d89-76274aac05b1 -->
 - [ ] `2026-12-12` `ashgabat-v2` `#skills-checkout-behind-origin` — variant-lab skill loaded from ~/conductor/repos/micah-skills master 3 commits behind origin, so the lab was built without the just-merged inline comments (#24); user had to ask, ~6 extra calls to find + retrofit. Fix: auto ff-pull the skills checkout at session start (hook) or have skills check origin before use <!-- scout:session=87ab61c8-6631-47ae-9d89-76274aac05b1 -->
+- [ ] `2026-12-12` `moscow-v1` `#precommit-pint-on-merge` — linkfount pre-commit hook runs Pint on every staged PHP file, so a 260-commit main merge ran Pint on 1,223 files (~10 min, blew the 120s Bash timeout); Fix: hook should skip when MERGE_HEAD exists or only lint files differing from the merge parents <!-- scout:session=a1f0e45b-40f7-4bf7-bd35-abb6f13c1eb0 -->
+
 
 
 
