@@ -1,7 +1,7 @@
 # Variant lab taste
 
 ## Calibration
-visual: recommendation picked 5 of 17 rounds, partly 2 (daily-office landing r1: rec A, lukewarm; r2: F+J, rec + challenger; r3: rec K) (quick buttons r1: challenger E over rec A; r2: H, my #3, over rec F — the one that kept a cost low (one-tap logging) beat the purer take) (day report r1: rec A lost to B foods-first) (log table r1+r2: kept Current over all ten, structure and copy — when asked to vary a recently-picked surface, ask what's wrong with it first) (log lab r2: challenger J won over my F; r3: rec K picked) (last 3: yes, partly, yes); OG lab also went to the bolder layout (H) over the literal reading of the note (F); moderation lab ended on J, not my F — rank the bolder structural layout above the restrained tidy-up
+visual: recommendation picked 6 of 18 rounds, partly 2 (linkfount landing clutter r1: rec A three acts picked via comments) (daily-office landing r1: rec A, lukewarm; r2: F+J, rec + challenger; r3: rec K) (quick buttons r1: challenger E over rec A; r2: H, my #3, over rec F — the one that kept a cost low (one-tap logging) beat the purer take) (day report r1: rec A lost to B foods-first) (log table r1+r2: kept Current over all ten, structure and copy — when asked to vary a recently-picked surface, ask what's wrong with it first) (log lab r2: challenger J won over my F; r3: rec K picked) (last 3: yes, partly, yes); OG lab also went to the bolder layout (H) over the literal reading of the note (F); moderation lab ended on J, not my F — rank the bolder structural layout above the restrained tidy-up
 
 ## General
 
@@ -26,7 +26,10 @@ visual: recommendation picked 5 of 17 rounds, partly 2 (daily-office landing r1:
 - [visual] the current site's look (serif two-tone headlines, tracked caps kickers with rule, sage, dotted paper) reads as LLM-y too · stated 2026-12-06
 
 ## mjlatty/linkfount-tall
-- [visual] one page with current state visible over tabs (settings: one quiet page; moderation: tabs lost) · 2 for, 0 against · last 2026-11-25
+- [visual] landing: fewer merged bands with plain headings over trimming every section in place or cutting the essays/principles/FAQ outright · 1 for, 0 against · last 2026-12-12
+- [visual] landing hero states the positioning (link-in-bio simplicity + website power) over a wistful slogan · stated 2026-12-12 (comment on "Your someday website, today.")
+- [visual] landing: Features as its own section, not folded into another band · stated 2026-12-12
+- [visual] one page with current state visible over tabs (settings: one quiet page; moderation: tabs lost) · 2 for, 1 against (landing: static no-tabs challenger lost) · last 2026-11-25
 - [visual] persistent left index (status, jump links with counts) beside the content over a top status band or tiles (settings index; moderation J) · 2 for, 0 against · last 2026-11-25
 - [visual] work dashboards: main column + right tools rail over one long single column · 2 for, 0 against · last 2026-11-25
 - [visual] work queues: every case's detail visible in the list over master–detail or expand-to-read rows · 1 for, 0 against · last 2026-11-25

@@ -1044,3 +1044,10 @@ after pick (2026-12-12): hero copy settled by the user: "Periodic notes with the
 after pick (2026-12-12): accent: "I think I'd rather we use a blue or green accent color instead of rust"; shown Slate / Midnight / Forest, picked Slate (#336a8a, my rec)
 final: promoted 2026-12-12 — L (Inter heads in the wordmark's weight, white, hero split, Slate accent) with the owner's hero copy; share sheet moved from "ways to open" to features; lab taken down
 clarified 2026-12-12: "I mean 1-4" — the LLM-y parts were: every heading a question plus italic quoted questions; the gold second half on every headline; copy that narrates the page; numbers crammed into every label and repeated. Not the three-act structure.
+
+## 2026-12-12 · mjlatty/linkfount-tall · visual · landing page clutter · round 1
+offered: A three acts: setting up / keeping it current / pricing (rec) · B one of each, current order · C show don't tell, essays cut · D still page, no tabs or motion (challenger: motion + tabs as clutter) · E trim in place
+picked: A (inferred: all three inline comments on A, no Pick line)
+comments: A hero "The simplicity of a link-in-bio. The power and professionalism of a website. <- I think something like this might be better as clear hero" · A setup "I'd rather we have a two column setup - "Set up in minutes" "Chore-free upkeep". The "we find your fresh links" could maybe replace step 4 in the set up process" · A features "I think features deserves its own section"
+recommendation picked: yes
+taste: fewer, merged bands with plain headings and every idea kept; passed on cutting the principles/FAQ (C), keeping every section (E) and the static no-tabs page (D); wants the hero to state the positioning (link-in-bio simplicity, website power) and Features kept as its own section
