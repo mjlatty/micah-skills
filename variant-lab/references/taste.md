@@ -46,6 +46,7 @@ One entry per round, appended when the pick comes back:
 ## 2026-11-24 · owner/app · visual · settings page · round 2
 offered: F two-column, plan beside usage (rec) · G attention-first list · H tabs by area · I single scroll, sticky index · J cards that open into drawers (challenger: tabs)
 picked: G+F · note: "G's ordering, F's plan card"
+comments: F "plan card hides the renewal date" · H "tabs again, no"
 recommendation picked: no
 taste: problem-first ordering, current state visible without a click, real numbers on cards; passed on tabs and drawers
 ```
@@ -54,6 +55,10 @@ taste: problem-first ordering, current state visible without a click, real numbe
   challenger with what it tested.
 - **picked**: exactly what came back, with the note quoted. A note is the user's own words. Don't
   paraphrase it.
+- **comments** (optional, visual labs): the round's inline comments that bear on taste, each as
+  the variant's letter and the comment quoted briefly in the user's own words, like a note. Leave
+  out comments that only fix a typo or a bug, and leave the line out when there were none. The full
+  set stays in `.context/lab/comments-round-<n>.json`; this line is what outlives the workspace.
 - **recommendation picked**: `yes`, `no`, or `partly` for a mix that includes it.
 - **taste**: the sentence from step 5.1 of the skill, as said to the user (after their correction, if
   they made one).

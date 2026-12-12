@@ -20,7 +20,7 @@ Agent skills, kept in one place and installed into whichever harnesses are on th
 | `skill-scout` | Records or audits friction, skill failures, and token waste, then harvests evidence into fixes |
 | `teach-me` | Teaches one concept from your own repo's good and bad examples, quizzes you, checks version-specific facts, and logs what you've learned |
 | `technical-blog` | Technical posts written from the conversation that produced the work |
-| `variant-lab` | Five whole, ranked alternatives per round, compared against what exists today: pages on a local lab page, engineering approaches as working code through one shared test, or product decisions as side-by-side write-ups. Rounds converge on your picks, and a taste log kept across projects shapes future labs |
+| `variant-lab` | Five whole, ranked alternatives per round, compared against what exists today: pages on a local lab page, engineering approaches as working code through one shared test, or product decisions as side-by-side write-ups. On a lab page you can click any part of any variant and leave a comment, which the agent reads before ranking the next round. Rounds converge on your picks, and a taste log kept across projects shapes future labs |
 
 `icp-definition` is the hub: it writes an `icps/` folder into a project, and `copywriting`,
 `seo-improvement`, `monetization-strategy`, `product-changelog`, and `technical-blog` read it for

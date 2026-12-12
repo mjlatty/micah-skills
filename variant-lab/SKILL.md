@@ -82,8 +82,9 @@ and say what it tests. Without one, the log only ever confirms itself.
 **Rank them** once they're built and checked, not before. A is the one you'd ship, B the next, and
 so on down to E. Rank by how well each serves the people it's for within the project's rules, not by
 how novel it is, and by what the taste log says this user picks. The recommendation is a prediction
-of their pick, and the log keeps its track record. Reletter the variants to match the ranking before
-you present them, so the letter and the rank always agree.
+of their pick, and the log keeps its track record. In a visual lab, read the comments file
+(`.context/lab/comments.json`) before ranking any round; step 5 says how comments weigh. Reletter
+the variants to match the ranking before you present them, so the letter and the rank always agree.
 
 **Parallelize** when building five whole variants is more than a few minutes' work: one worker per
 variant, split the way the guide says. Tell each worker to touch only its own files. Brief every
@@ -111,17 +112,32 @@ for its kind.
 - Ask for one pick: a single letter (`Pick: C`), or a mix with a note saying what to take from each
   (`Pick: B+D` — "B's layout, D's copy"). The visual lab's picker produces this line. The other labs
   end with a `Pick:` line to fill in.
+- In a visual lab, tell the user they can also comment on any variant: press C (or click Comment),
+  click the part, type a note. Comments are saved where you can read them, so they don't need to
+  be pasted back with the pick.
 
 ## 5. Later rounds: converge on their taste
 
 When a pick comes back, read it as evidence, the passed-over variants included. A note outranks
 your inference, and a mix is the most specific evidence of all.
 
+In a visual lab, read the comments file (`.context/lab/comments.json`) first, before inferring
+anything from the pick and before ranking any round. Comments are notes pinned to a part of a
+variant ("this number needs a source", "the headline is too quiet"), and they weigh like a pick's
+note: they outrank your inference, including comments on variants that lost. Each one names its
+variant by the label the picker shows, so a comment on `D · #4` means the D the user saw. If the
+file is missing or empty, check whether the overlay warned "saved in this browser only" and ask
+for "Copy as Markdown" before concluding there were none. A comment's `replies` are part of it:
+the user's later replies refine or overrule the comment. To answer a question asked in a comment,
+append `{"by": "agent", "body": "…", "created": "<ISO time>"}` to its `replies` in the file, and
+tell the user in chat as well; the overlay shows it under the comment.
+
 1. **Write the inferred taste down** in a sentence or two, naming both what won and what lost
    ("concrete artifacts with real numbers, problem-first, split layouts; passed on slogans and
    centered statements", or "keep it in the database, no new dependencies; passed on the queue and
-   the event log"). Say it to the user. That sentence is the brief for every worker, and it lets
-   the user correct the reading before more is built on it.
+   the event log"). Quote the comments that shaped it in the user's own words ("you flagged F's
+   'plan card hides the renewal date'"). Say it to the user. That sentence is the brief for every
+   worker, and it lets the user correct the reading before more is built on it.
 2. **Record the round in the taste log**: append it to `picks.md`, update the profile, and commit
    back it up with `scripts/backup.sh sync`, as [references/taste.md](references/taste.md)
    describes. If the user corrected your taste sentence or stated a preference outright, record it
@@ -131,7 +147,9 @@ your inference, and a mix is the most specific evidence of all.
    and keep the picked letters as the reference for the next round, one click away like Current
    and outside the five. Losers left in the lab crowd it and pull new variants back toward ideas the
    user already turned down. Their screenshots, numbers and write-ups stay in `.context/lab/` as the
-   record.
+   record. In a visual lab, once you've read the round's comments, move
+   `.context/lab/comments.json` to `.context/lab/comments-round-<n>.json`, n being the round they
+   were made on, so the next round's overlay starts empty and the comments stay on record.
 4. **Write five new whole variants**, each a distinct take *within* the inferred direction,
    specified up front in one line each so the five don't converge. Where the user mixed, one of
    them is the blend the note describes, and the others try other ways of combining the same

@@ -206,6 +206,72 @@ Pick: B+D
 Note: B's layout, D's copy on the billing card
 ```
 
+## Inline comments
+
+The overlay from [../scripts/lab-comments.js](../scripts/lab-comments.js) (see "Build the lab" in
+[visual.md](visual.md)) needs a store and an include. The store, a GET/PUT pair over one JSON file:
+
+```php
+// app/Http/Controllers/LabCommentsController.php
+final class LabCommentsController extends Controller
+{
+    public function show(): Response
+    {
+        $path = $this->path();
+
+        return response(is_file($path) ? File::get($path) : '[]', 200, ['Content-Type' => 'application/json']);
+    }
+
+    public function update(Request $request): Response
+    {
+        $comments = $request->json()->all();
+        abort_unless(array_is_list($comments), 400, 'Expected an array');
+        File::ensureDirectoryExists(dirname($this->path()));
+        File::put($this->path(), json_encode($comments, JSON_PRETTY_PRINT | JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE)."\n");
+
+        return response()->noContent();
+    }
+
+    /** .context/lab/ where the project has one (the agent reads it there), else storage/app/lab/ (gitignored). */
+    private function path(): string
+    {
+        return is_dir(base_path('.context'))
+            ? base_path('.context/lab/comments.json')
+            : storage_path('app/lab/comments.json');
+    }
+}
+```
+
+Register it beside the lab route, inside the same local-only guard. The PUT has to skip CSRF
+protection, since the overlay sends no token. That's acceptable only because the route never
+exists outside local. Laravel 13's `web` group runs `PreventRequestForgery`; excluding the
+deprecated `ValidateCsrfToken` or `VerifyCsrfToken` instead leaves it running, and the PUT gets a
+419. On Laravel 11 and 12, exclude `ValidateCsrfToken`.
+
+```php
+// routes/web.php
+use Illuminate\Foundation\Http\Middleware\PreventRequestForgery;
+
+if (app()->isLocal()) {
+    Route::get('/settings-lab', SettingsLabController::class)->name('settings-lab');
+    Route::get('/__lab/comments', [LabCommentsController::class, 'show']);
+    Route::put('/__lab/comments', [LabCommentsController::class, 'update'])->withoutMiddleware(PreventRequestForgery::class);
+}
+```
+
+Copy the script to `resources/lab/lab-comments.js`, not `public/`, where it would deploy. In the
+lab view, put the variant's label in a meta tag beside the `noindex` one, and inline the script
+after the picker. Inlining is why the file must never contain a literal closing script tag:
+
+```blade
+<meta name="lab-variant" content="{{ $labelFor($pick) }}">
+…
+<script data-endpoint="/__lab/comments">{!! file_get_contents(resource_path('lab/lab-comments.js')) !!}</script>
+```
+
+The picker's id is `#lab-picker`, the overlay's default skip, so it never takes a comment. At
+promotion, delete the controller, both routes and `resources/lab/`.
+
 ## Variant files
 
 One directory per variant, named for its idea: `resources/views/settings/variants/{name}/`, with an
@@ -271,7 +337,11 @@ for v in current a b c d e; do
   c=$(curl -s -o /dev/null -w "%{http_code}" "https://app.test/settings-lab?v=$v"); [ "$c" != 200 ] && echo "FAIL v=$v $c"
 done
 curl -s -o /dev/null -w "live %{http_code}\n" https://app.test/settings   # 302 to login is fine for a signed-in page
+curl -s -o /dev/null -w "comments %{http_code}\n" https://app.test/__lab/comments   # 200
 ```
+
+Then round-trip a test comment as [visual.md](visual.md) shows. A 419 on the PUT means the CSRF
+middleware is still on the route (see "Inline comments").
 
 Then run Pint and PHPStan on the touched PHP, and the tests that render the live page, to confirm the
 `viewData()` extraction and the body partial changed nothing.
