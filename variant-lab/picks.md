@@ -1040,3 +1040,5 @@ recommendation picked: no
 taste: serif for headings only with Inter for text, on pure white, over serif-everywhere (K, M), cream/warm paper (K, N) and the dark panel (O); hero as a split with the screenshot beside the copy, not a full-width panel below
 after pick (2026-12-12): "The daily note example still sucks - it should be more like jotted random thoughts, ideas, quotes instead of pure logistic"; "Should use the same font for titles as we do for the overall site title actually" (headings moved from Garamond to the wordmark's heavy Inter)
 after pick (2026-12-12): "I like L. but hero should be \"Periodic\" instead of \"daily\"" (hero: "Periodic notes for iPhone.", overriding the copy record's avoid-"periodic" rule)
+after pick (2026-12-12): hero copy settled by the user: "Periodic notes with the right frills." / "The new home for your jots, thoughts, and scribbles." (their own lines; character over plain description in the hero)
+after pick (2026-12-12): accent: "I think I'd rather we use a blue or green accent color instead of rust"; shown Slate / Midnight / Forest, picked Slate (#336a8a, my rec)
