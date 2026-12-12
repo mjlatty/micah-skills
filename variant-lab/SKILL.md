@@ -127,7 +127,10 @@ variant ("this number needs a source", "the headline is too quiet"), and they we
 note: they outrank your inference, including comments on variants that lost. Each one names its
 variant by the label the picker shows, so a comment on `D · #4` means the D the user saw. If the
 file is missing or empty, check whether the overlay warned "saved in this browser only" and ask
-for "Copy as Markdown" before concluding there were none.
+for "Copy as Markdown" before concluding there were none. A comment's `replies` are part of it:
+the user's later replies refine or overrule the comment. To answer a question asked in a comment,
+append `{"by": "agent", "body": "…", "created": "<ISO time>"}` to its `replies` in the file, and
+tell the user in chat as well; the overlay shows it under the comment.
 
 1. **Write the inferred taste down** in a sentence or two, naming both what won and what lost
    ("concrete artifacts with real numbers, problem-first, split layouts; passed on slogans and

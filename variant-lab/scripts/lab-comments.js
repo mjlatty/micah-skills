@@ -21,8 +21,12 @@
 //   page defines it, else <meta name="lab-variant" content="...">, else the path plus the query
 //   params listed in data-variant-params. Set the meta to the variant's on-screen label
 //   ("B · #2 — Two columns, plan beside usage") so comments name variants the way the picker does.
-// - "Comments" opens a panel with every comment across every variant, grouped by variant; clicking
-//   one on another variant opens that variant and flashes its pin. "Copy as Markdown" copies all.
+// - "Comments" (or I) opens a panel with every comment across every variant, grouped by variant;
+//   clicking one on another variant opens that variant and flashes its pin. "Copy as Markdown"
+//   copies all of them, replies included.
+// - Click a pin to read its comment, reply, resolve, edit or delete it. Replies are stored on the
+//   comment as replies: [{ by, body, created }]; by is "user" from this UI, and the agent can add
+//   its own with by: "agent" by editing the JSON file.
 // - Storage: GET/PUT of the whole JSON array at data-endpoint (a dev-only route that writes
 //   .context/lab/comments.json, so the agent reads the file directly). If the endpoint is missing,
 //   comments stay in localStorage, the bar says "saved in this browser only", and "Copy as
@@ -165,7 +169,14 @@
       .card textarea { width: 100%; min-height: 80px; padding: 6px; border: 1px solid #ccc; border-radius: 6px;
         resize: vertical; color: #111; background: #fff; }
       .card .meta { margin: 0 0 6px; color: #666; font-size: 11px; word-break: break-word; }
+      .card { max-height: calc(100vh - 16px); overflow: auto; }
       .card .body { margin: 0 0 8px; white-space: pre-wrap; }
+      .replies { margin: 0 0 8px; padding-left: 8px; border-left: 2px solid #eee; }
+      .reply { margin: 0 0 6px; white-space: pre-wrap; }
+      .reply b { font-weight: 700; }
+      .card textarea.answer { min-height: 44px; }
+      .panel .body { white-space: pre-wrap; }
+      .panel .reply { color: #444; }
       .card .row { display: flex; justify-content: flex-end; gap: 6px; margin-top: 8px; }
       .card button { color: #111; background: #eee; }
       .card button.primary { background: #111; color: #fff; }
@@ -187,7 +198,7 @@
     <div class="layer"></div>
     <div class="bar">
       <button type="button" data-act="mode" title="Comment mode (C)">Comment</button>
-      <button type="button" data-act="panel">Comments <span data-count></span></button>
+      <button type="button" data-act="panel" title="All comments (I)">Comments <span data-count></span></button>
     </div>`;
   const $ = (sel) => root.querySelector(sel);
   const outline = $(".outline");
@@ -276,13 +287,40 @@
     closeCards();
     const card = document.createElement("div");
     card.className = "card";
-    card.innerHTML = `<p class="meta"></p><p class="body"></p>
+    card.innerHTML = `<p class="meta"></p><p class="body"></p><div class="replies" hidden></div>
+      <textarea class="answer" placeholder="Reply"></textarea>
+      <div class="row"><button type="button" data-act="reply">Reply</button></div>
       <div class="row"><button type="button" data-act="delete">Delete</button>
       <button type="button" data-act="resolve"></button>
       <button type="button" data-act="edit">Edit</button>
       <button type="button" class="primary" data-act="close">Close</button></div>`;
     card.querySelector(".meta").textContent = `${c.variant} · ${describe(c)}`;
     card.querySelector(".body").textContent = c.body;
+    const thread = card.querySelector(".replies");
+    for (const r of c.replies || []) {
+      const p = document.createElement("p");
+      p.className = "reply";
+      p.innerHTML = "<b></b> <span></span>";
+      p.querySelector("b").textContent = `${who(r)}:`;
+      p.querySelector("span").textContent = r.body;
+      thread.append(p);
+    }
+    thread.hidden = !c.replies?.length;
+    const answer = card.querySelector(".answer");
+    const reply = async () => {
+      const body = answer.value.trim();
+      if (!body) return;
+      (c.replies ||= []).push({ by: "user", body, created: new Date().toISOString() });
+      await save();
+      render();
+      show(c, clientX, clientY);
+    };
+    card.querySelector('[data-act="reply"]').onclick = reply;
+    answer.addEventListener("keydown", (e) => {
+      if (e.key === "Enter" && (e.metaKey || e.ctrlKey)) reply();
+      if (e.key === "Escape") closeCards();
+      e.stopPropagation();
+    });
     card.querySelector('[data-act="resolve"]').textContent = c.resolved ? "Reopen" : "Resolve";
     card.querySelector('[data-act="close"]').onclick = closeCards;
     card.querySelector('[data-act="edit"]').onclick = () =>
@@ -303,6 +341,7 @@
     place(card, clientX, clientY);
   };
 
+  const who = (r) => (r.by === "agent" ? "Agent" : "You");
   const here = () => comments.filter((c) => c.variant === variant());
 
   const drawPins = () => {
@@ -332,7 +371,8 @@
           `## ${v}`,
           ...list.map(
             (c, i) =>
-              `${i + 1}. ${c.resolved ? "~~" : ""}${describe(c)} — ${c.body}${c.resolved ? "~~ (resolved)" : ""}`,
+              `${i + 1}. ${c.resolved ? "~~" : ""}${describe(c)} — ${c.body}${c.resolved ? "~~ (resolved)" : ""}` +
+              (c.replies || []).map((r) => `\n   - ${who(r)}: ${r.body}`).join(""),
           ),
         ].join("\n"),
       )
@@ -370,6 +410,12 @@
           '<span class="n"></span><span><span class="body"></span><br><span class="hint"></span></span>';
         item.querySelector(".n").textContent = i + 1;
         item.querySelector(".body").textContent = c.body;
+        for (const r of c.replies || []) {
+          const line = document.createElement("span");
+          line.className = "reply";
+          line.textContent = `\n${who(r)}: ${r.body}`;
+          item.querySelector(".body").append(line);
+        }
         item.querySelector(".hint").textContent =
           describe(c) + (v === current && !find(c) ? " · element not found on this page" : "");
         item.onclick = () => {
@@ -468,17 +514,16 @@
   );
   document.addEventListener("keydown", (e) => {
     const typing = e.target.closest?.("input, textarea, select, [contenteditable]") || ours(e);
+    const plain = !typing && !e.metaKey && !e.ctrlKey && !e.altKey;
+    const key = e.key.toLowerCase();
     if (e.key === "Escape") {
       setMode(false);
       closeCards();
-    } else if (
-      !typing &&
-      (e.key === "c" || e.key === "C") &&
-      !e.metaKey &&
-      !e.ctrlKey &&
-      !e.altKey
-    ) {
+    } else if (plain && key === "c") {
       setMode(!mode);
+    } else if (plain && key === "i") {
+      panelOpen = !panelOpen;
+      drawPanel();
     }
   });
 

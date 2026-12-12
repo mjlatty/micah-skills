@@ -49,7 +49,8 @@ the query string. Ingredients:
   stands on its own.
 - **Inline comments.** Copy [../scripts/lab-comments.js](../scripts/lab-comments.js) into the lab's
   own directory and include it on the lab page, so the user can press C, click any part of any
-  variant and leave a note pinned there. It needs three things from the project:
+  variant and leave a note pinned there, reply under it, and press I to see every comment on every
+  variant. It needs three things from the project:
   - A dev-only endpoint at `/__lab/comments`: GET returns the stored JSON array (`[]` when there's
     no file yet), PUT replaces it with the request body (400 if it isn't an array). Store it at
     `.context/lab/comments.json`, or the project's gitignored scratch directory, so you can read
