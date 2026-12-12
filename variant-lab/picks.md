@@ -1038,3 +1038,4 @@ offered: K Newsreader, warm paper (rec) · L Garamond heads, Inter text · M Sou
 picked: L · note: "L, but I'd rather the mock go to the right of the herok instead of full width below it"
 recommendation picked: no
 taste: serif for headings only with Inter for text, on pure white, over serif-everywhere (K, M), cream/warm paper (K, N) and the dark panel (O); hero as a split with the screenshot beside the copy, not a full-width panel below
+after pick (2026-12-12): "The daily note example still sucks - it should be more like jotted random thoughts, ideas, quotes instead of pure logistic"; "Should use the same font for titles as we do for the overall site title actually" (headings moved from Garamond to the wordmark's heavy Inter)

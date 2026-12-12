@@ -16,9 +16,10 @@ visual: recommendation picked 5 of 17 rounds, partly 2 (daily-office landing r1:
 - [visual] landing page like Linear / iA Writer: plain, direct, product-first · stated 2026-12-06
 - [any] no LLM tells: no page-wide conceits, no two-beat formula headlines or cute section titles, no invented vignettes, no scattered disclaimers · stated 2026-12-06
 - [visual] landing: F's structure (hairline grids, cropped real screens, mono file list), light, literary serif · stated 2026-12-12
-- [visual] serif for headings, Inter for text, on pure white, over serif everywhere or cream/warm paper · 1 for, 0 against · last 2026-12-12
+- [visual] headings in the wordmark's face (heavy, tight Inter), Inter text, pure white; the literary serif lasted one round (L picked, then 'use the same font for titles as the site title') · stated 2026-12-12
+- [visual] pure white over cream/warm paper · 1 for, 0 against · last 2026-12-12
 - [visual] hero split: screenshot beside the copy over a full-width panel below · stated 2026-12-12
-- [visual] app screenshots need plain, realistic demo content (literary vignettes read weak) · stated 2026-12-12
+- [visual] app screenshot demo notes: jotted thoughts, ideas, quotes, a saved link (a scratchpad), not logistics and not literary vignettes · stated 2026-12-12
 - [visual] the current site's look (serif two-tone headlines, tracked caps kickers with rule, sage, dotted paper) reads as LLM-y too · stated 2026-12-06
 
 ## mjlatty/linkfount-tall
