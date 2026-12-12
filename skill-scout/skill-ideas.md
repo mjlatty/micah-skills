@@ -363,6 +363,8 @@
 - [ ] `2026-12-04` `houston` `#variant-lab-shoot-no-lazy-scroll` — shoot.mjs captures before lazy-loaded images load (gallery screenshots blank); all 5 workers wrote their own scroll+dark scripts (~5 duplicate scripts, one worker hit a timeout). Fix: shoot.mjs scrolls the page before capture and takes a --dark flag (colorScheme dark) <!-- scout:session=1670b4cf-1dcf-4738-bd31-4b2d500ff2cb -->
 - [ ] `2026-12-12` `whitehorse` `#private-serve-port-collision` — memory note suggests artisan serve on :8765 for screenshots; another workspace already held it, so my server failed silently and screenshots showed a 404 from the other app; ~3 tool calls lost; Fix: pick a free port (lsof -i) and check serve.log for "Address already in use" before shooting <!-- scout:session=c222766d-72d2-4612-9714-e44eb890b71d -->
 - [ ] `2026-12-12` `melbourne` `#simctl-boot-ambiguous-name` — `xcrun simctl boot "iPhone 17 Pro"` exits 22 silently when two devices share the name (dwmy marketing capture); cost: one wasted background run + diagnosis; Fix: capture skill/CLAUDE.md should boot by UDID (`xcrun simctl list devices available | grep` first) and `simctl bootstatus` before capture <!-- scout:session=d7853012-ced7-4eeb-8086-7ae2924f5b9f -->
+- [ ] `2026-12-12` `little-rock` `#pgrep-fl-dumps-heredoc-commands` — pgrep -fl xcodebuild matched another agent's zsh wrapper whose argv held a 200-line heredoc; cut -c1-160 is per line so the whole script printed twice (~6k tokens). reclaim-disk-space usual-suspects.sh has the same pgrep -fl xcodebuild | cut line; Fix: use pgrep -x xcodebuild (or pgrep -l) and print args via ps -o args= -p PID | head -c 160 <!-- scout:session=4ca83391-27d1-4aa6-b4c1-346400d3cf50 -->
+
 
 
 
