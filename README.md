@@ -13,7 +13,7 @@ Agent skills, kept in one place and installed into whichever harnesses are on th
 | `post-deploy-checklist` | Captures manual post-deploy steps into a durable file that `pr-description` renders into the PR body |
 | `pr-description` | Skimmable PR bodies covering why the change exists, the business context and concepts behind it, its tradeoffs, and its risks |
 | `product-changelog` | User-facing feature announcements from a branch |
-| `prose-style` | Editing pass that tightens prose without flattening its voice |
+| `prose-style` | Editing pass that tightens prose and strips AI tells, with a linter for the mechanical ones |
 | `reclaim-disk-space` | Traces a full disk or "out of application memory" to its real cause, then clears only what regenerates |
 | `reddit-research` | Pulls real Reddit discussion via archive APIs, since direct scraping is blocked |
 | `run-laravel-valet` | Cold-starts a Laravel app over HTTPS locally and verifies it serves real pages |

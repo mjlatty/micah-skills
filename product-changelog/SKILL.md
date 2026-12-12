@@ -21,4 +21,6 @@ If the feature serves an ICP ranked **later**, or mostly serves an **anti-ICP**,
 
 No `icps/` folder: infer the audience from the branch and thread, and state the assumption at the top of the draft so it can be corrected.
 
+Before saving, give the draft a `prose-style` editing pass, including its marketing-copy section. Where the project's prompt file disagrees with it, the prompt file wins.
+
 Output the post to `docs/product-changelog/` with a descriptive filename.

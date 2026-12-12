@@ -75,6 +75,8 @@ Count the words: write the draft to a temp file and run `wc -w`. If you're over 
 
 Then ask of each sentence: does it explain why the PR is needed, give the reviewer a concept or risk they'd otherwise miss, or resolve a likely misunderstanding? If not, cut it. See [the worked examples](references/example.md) for the intended level of detail.
 
+Finally, give the prose a `prose-style` pass for sentence-level flab and AI tells.
+
 ## Deliver
 
 For a description-only request, return Markdown ready to paste. For a request to open or update a PR, prepare the body and complete the authorized action without adding a confirmation step. Pass multiline bodies through `--body-file` or a structured tool argument so shell quoting cannot corrupt them. After opening a PR, if this workspace has already opened another one, record both with `linked-prs`.

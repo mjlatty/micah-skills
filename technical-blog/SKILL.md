@@ -21,4 +21,6 @@ Be honest about the mismatch when there is one. A technical post usually reaches
 
 No `icps/` folder: write for the practitioner the thread implies, and say who that is at the top of the draft.
 
+Before saving, give the draft a `prose-style` editing pass. Where the project's prompt file disagrees with it, the prompt file wins.
+
 Output the post to `docs/technical-blog/` with a descriptive filename.
