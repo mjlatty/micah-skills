@@ -1,7 +1,7 @@
 # Variant lab taste
 
 ## Calibration
-visual: recommendation picked 6 of 18 rounds, partly 2 (linkfount landing clutter r1: rec A three acts picked via comments) (daily-office landing r1: rec A, lukewarm; r2: F+J, rec + challenger; r3: rec K) (quick buttons r1: challenger E over rec A; r2: H, my #3, over rec F — the one that kept a cost low (one-tap logging) beat the purer take) (day report r1: rec A lost to B foods-first) (log table r1+r2: kept Current over all ten, structure and copy — when asked to vary a recently-picked surface, ask what's wrong with it first) (log lab r2: challenger J won over my F; r3: rec K picked) (last 3: yes, partly, yes); OG lab also went to the bolder layout (H) over the literal reading of the note (F); moderation lab ended on J, not my F — rank the bolder structural layout above the restrained tidy-up
+visual: recommendation picked 7 of 19 rounds (orrin health chart r1: rec A, after asking for the rec), partly 2 (linkfount landing clutter r1: rec A three acts picked via comments) (daily-office landing r1: rec A, lukewarm; r2: F+J, rec + challenger; r3: rec K) (quick buttons r1: challenger E over rec A; r2: H, my #3, over rec F — the one that kept a cost low (one-tap logging) beat the purer take) (day report r1: rec A lost to B foods-first) (log table r1+r2: kept Current over all ten, structure and copy — when asked to vary a recently-picked surface, ask what's wrong with it first) (log lab r2: challenger J won over my F; r3: rec K picked) (last 3: yes, partly, yes); OG lab also went to the bolder layout (H) over the literal reading of the note (F); moderation lab ended on J, not my F — rank the bolder structural layout above the restrained tidy-up
 
 ## General
 
@@ -59,7 +59,8 @@ visual: recommendation picked 6 of 18 rounds, partly 2 (linkfount landing clutte
 - [visual] small labels in sentence case, no tracked all-caps ("Delivered", "Marked misread") · stated 2026-11-30
 - [visual] fewer containers: a question without a card beat four carded versions · 1 for, 1 against (day report: carded B over bubble D) · last 2026-12-01
 - [visual] reports: show where numbers came from (each food with what it added) over a sorted verdict, prose, meal-time grouping or a spreadsheet · 2 for, 0 against · last 2026-12-01
-- [visual] filter in place on one screen over a pushed drill-in (day report: totals grid picks the measure) · 1 for, 0 against · last 2026-12-01
+- [visual] filter in place on one screen over a pushed drill-in (day report: totals grid picks the measure; health chart: range buttons on the card) · 2 for, 0 against · last 2026-12-21
+- [visual] charts: a full chart with axes on a card in the thread over a sparkline or a bare line in a bubble · 1 for, 0 against · last 2026-12-21
 - [visual] the log's expanded table stays as shipped (boxed grid, header row, grey chevron, group under name) over every restructure and every copy/edit-cue change · 2 for, 0 against · last 2026-12-01
 - [visual] quiet edit cues (grey chevron) over accent-coloured links, pencils, footer instructions or an Edit toggle · 1 for, 0 against · last 2026-12-01
 - [visual] composer: split by keyboard state — while reading, questions that send + one row of usual starts; while writing, typing pills — over stacking both while writing, a menu, bubble questions, header or in-thread questions, icon-only · 2 for, 0 against · last 2026-12-01

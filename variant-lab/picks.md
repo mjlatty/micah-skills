@@ -1051,3 +1051,10 @@ picked: A (inferred: all three inline comments on A, no Pick line)
 comments: A hero "The simplicity of a link-in-bio. The power and professionalism of a website. <- I think something like this might be better as clear hero" · A setup "I'd rather we have a two column setup - "Set up in minutes" "Chore-free upkeep". The "we find your fresh links" could maybe replace step 4 in the set up process" · A features "I think features deserves its own section"
 recommendation picked: yes
 taste: fewer, merged bands with plain headings and every idea kept; passed on cutting the principles/FAQ (C), keeping every section (E) and the static no-tabs page (D); wants the hero to state the positioning (link-in-bio simplicity, website power) and Features kept as its own section
+
+## 2026-12-21 · mjlatty/orrin · visual · iOS health reading chart · round 1 (final)
+offered: A chart card, range in place (rec) · B summary row, sheet with readings · C against your usual band · D weekly averages · E chart in Orrin's bubble (challenger: does a chart need a card)
+picked: A (final) · notes: asked "what's your rec" (A, leading with the latest number instead of the 30-day average, source back on the card), then "yes I like a"
+recommendation picked: yes (after asking)
+taste: the full chart in the thread with ranges switching in place; passed on a sparkline that opens a sheet, a "usual" band, weekly ranges and a bare line in a bubble
+final: promoted 2026-12-21 with both changes; "last" dropped from reading buttons
